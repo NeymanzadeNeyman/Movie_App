@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ca r221.14\\source\\repos\\ConsoleApp7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FC345B34-099D-4CCA-8D79-E5642F38ACCC}|ConsoleApp7\\ConsoleApp7.csproj|c:\\users\\ca r221.14\\source\\repos\\consoleapp7\\consoleapp7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC345B34-099D-4CCA-8D79-E5642F38ACCC}|ConsoleApp7\\ConsoleApp7.csproj|solutionrelative:consoleapp7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC345B34-099D-4CCA-8D79-E5642F38ACCC}|ConsoleApp7\\ConsoleApp7.csproj|c:\\users\\ca r221.14\\source\\repos\\consoleapp7\\consoleapp7\\services\\moviemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC345B34-099D-4CCA-8D79-E5642F38ACCC}|ConsoleApp7\\ConsoleApp7.csproj|solutionrelative:consoleapp7\\services\\moviemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC345B34-099D-4CCA-8D79-E5642F38ACCC}|ConsoleApp7\\ConsoleApp7.csproj|c:\\users\\ca r221.14\\source\\repos\\consoleapp7\\consoleapp7\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC345B34-099D-4CCA-8D79-E5642F38ACCC}|ConsoleApp7\\ConsoleApp7.csproj|solutionrelative:consoleapp7\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC345B34-099D-4CCA-8D79-E5642F38ACCC}|ConsoleApp7\\ConsoleApp7.csproj|c:\\users\\ca r221.14\\source\\repos\\consoleapp7\\consoleapp7\\models\\media.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC345B34-099D-4CCA-8D79-E5642F38ACCC}|ConsoleApp7\\ConsoleApp7.csproj|solutionrelative:consoleapp7\\models\\media.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC345B34-099D-4CCA-8D79-E5642F38ACCC}|ConsoleApp7\\ConsoleApp7.csproj|c:\\users\\ca r221.14\\source\\repos\\consoleapp7\\consoleapp7\\interfaces\\iplayable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC345B34-099D-4CCA-8D79-E5642F38ACCC}|ConsoleApp7\\ConsoleApp7.csproj|solutionrelative:consoleapp7\\interfaces\\iplayable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC345B34-099D-4CCA-8D79-E5642F38ACCC}|ConsoleApp7\\ConsoleApp7.csproj|c:\\users\\ca r221.14\\source\\repos\\consoleapp7\\consoleapp7\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC345B34-099D-4CCA-8D79-E5642F38ACCC}|ConsoleApp7\\ConsoleApp7.csproj|solutionrelative:consoleapp7\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC345B34-099D-4CCA-8D79-E5642F38ACCC}|ConsoleApp7\\ConsoleApp7.csproj|c:\\users\\ca r221.14\\source\\repos\\consoleapp7\\consoleapp7\\consoleapp7.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FC345B34-099D-4CCA-8D79-E5642F38ACCC}|ConsoleApp7\\ConsoleApp7.csproj|solutionrelative:consoleapp7\\consoleapp7.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC345B34-099D-4CCA-8D79-E5642F38ACCC}|ConsoleApp7\\ConsoleApp7.csproj|c:\\users\\ca r221.14\\source\\repos\\consoleapp7\\consoleapp7\\data\\movies.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FC345B34-099D-4CCA-8D79-E5642F38ACCC}|ConsoleApp7\\ConsoleApp7.csproj|solutionrelative:consoleapp7\\data\\movies.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MovieManager.cs",
+              "DocumentMoniker": "C:\\Users\\ca r221.14\\source\\repos\\ConsoleApp7\\ConsoleApp7\\Services\\MovieManager.cs",
+              "RelativeDocumentMoniker": "ConsoleApp7\\Services\\MovieManager.cs",
+              "ToolTip": "C:\\Users\\ca r221.14\\source\\repos\\ConsoleApp7\\ConsoleApp7\\Services\\MovieManager.cs",
+              "RelativeToolTip": "ConsoleApp7\\Services\\MovieManager.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAswFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T10:18:33.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Genre.cs",
+              "DocumentMoniker": "C:\\Users\\ca r221.14\\source\\repos\\ConsoleApp7\\ConsoleApp7\\Models\\Genre.cs",
+              "RelativeDocumentMoniker": "ConsoleApp7\\Models\\Genre.cs",
+              "ToolTip": "C:\\Users\\ca r221.14\\source\\repos\\ConsoleApp7\\ConsoleApp7\\Models\\Genre.cs",
+              "RelativeToolTip": "ConsoleApp7\\Models\\Genre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T10:17:19.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\ca r221.14\\source\\repos\\ConsoleApp7\\ConsoleApp7\\Models\\Movie.cs",
+              "RelativeDocumentMoniker": "ConsoleApp7\\Models\\Movie.cs",
+              "ToolTip": "C:\\Users\\ca r221.14\\source\\repos\\ConsoleApp7\\ConsoleApp7\\Models\\Movie.cs",
+              "RelativeToolTip": "ConsoleApp7\\Models\\Movie.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAzwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T10:16:59.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Media.cs",
+              "DocumentMoniker": "C:\\Users\\ca r221.14\\source\\repos\\ConsoleApp7\\ConsoleApp7\\Models\\Media.cs",
+              "RelativeDocumentMoniker": "ConsoleApp7\\Models\\Media.cs",
+              "ToolTip": "C:\\Users\\ca r221.14\\source\\repos\\ConsoleApp7\\ConsoleApp7\\Models\\Media.cs",
+              "RelativeToolTip": "ConsoleApp7\\Models\\Media.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T10:16:48.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IPlayable.cs",
+              "DocumentMoniker": "C:\\Users\\ca r221.14\\source\\repos\\ConsoleApp7\\ConsoleApp7\\Interfaces\\IPlayable.cs",
+              "RelativeDocumentMoniker": "ConsoleApp7\\Interfaces\\IPlayable.cs",
+              "ToolTip": "C:\\Users\\ca r221.14\\source\\repos\\ConsoleApp7\\ConsoleApp7\\Interfaces\\IPlayable.cs",
+              "RelativeToolTip": "ConsoleApp7\\Interfaces\\IPlayable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T10:16:26.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "movies.json",
+              "DocumentMoniker": "C:\\Users\\ca r221.14\\source\\repos\\ConsoleApp7\\ConsoleApp7\\Data\\movies.json",
+              "RelativeDocumentMoniker": "ConsoleApp7\\Data\\movies.json",
+              "ToolTip": "C:\\Users\\ca r221.14\\source\\repos\\ConsoleApp7\\ConsoleApp7\\Data\\movies.json",
+              "RelativeToolTip": "ConsoleApp7\\Data\\movies.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-12T10:16:05.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ConsoleApp7.csproj",
+              "DocumentMoniker": "C:\\Users\\ca r221.14\\source\\repos\\ConsoleApp7\\ConsoleApp7\\ConsoleApp7.csproj",
+              "RelativeDocumentMoniker": "ConsoleApp7\\ConsoleApp7.csproj",
+              "ToolTip": "C:\\Users\\ca r221.14\\source\\repos\\ConsoleApp7\\ConsoleApp7\\ConsoleApp7.csproj",
+              "RelativeToolTip": "ConsoleApp7\\ConsoleApp7.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-12T10:14:56.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ca r221.14\\source\\repos\\ConsoleApp7\\ConsoleApp7\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp7\\Program.cs",
+              "ToolTip": "C:\\Users\\ca r221.14\\source\\repos\\ConsoleApp7\\ConsoleApp7\\Program.cs",
+              "RelativeToolTip": "ConsoleApp7\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T10:12:44.538Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

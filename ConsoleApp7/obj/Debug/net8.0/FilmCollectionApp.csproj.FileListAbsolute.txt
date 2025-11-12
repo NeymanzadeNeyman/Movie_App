@@ -1,0 +1,4 @@
+C:\Users\ca r221.14\source\repos\ConsoleApp7\ConsoleApp7\obj\Debug\net8.0\FilmCollectionApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ca r221.14\source\repos\ConsoleApp7\ConsoleApp7\obj\Debug\net8.0\FilmCollectionApp.AssemblyInfoInputs.cache
+C:\Users\ca r221.14\source\repos\ConsoleApp7\ConsoleApp7\obj\Debug\net8.0\FilmCollectionApp.AssemblyInfo.cs
+C:\Users\ca r221.14\source\repos\ConsoleApp7\ConsoleApp7\obj\Debug\net8.0\FilmCollectionApp.csproj.CoreCompileInputs.cache
